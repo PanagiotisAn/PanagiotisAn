@@ -1,16 +1,22 @@
-## Hi there 👋
+# Panagiotis Andreou
 
-<!--
-**PanagiotisAn/PanagiotisAn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Democritus University of Thrace and member of the university Cyber Security team.
 
-Here are some ideas to get you started:
+## Interests
+- Cybersecurity
+- Software development
+- Networking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+C · Linux · GitHub · Wireshark
+
+## Certifications
+- CCNAv7: Introduction to Networks
+- CCNAv7: Switching, Routing and Wireless Essentials
+- CCNAv7: Enterprise Networking, Security and Automation
+
+## Project
+- [Password Checker](https://github.com/PanagiotisAn/Password-Checker-)
+
+## Contact
+- [LinkedIn](https://www.linkedin.com/in/panagiotis-andreou-a588843b9)
